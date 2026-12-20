@@ -1,5 +1,3 @@
-# Final Year Project BABY
-
 # 🎙️ PhonicForge 🔍
 
 **PhonicForge** is an AI-powered web platform that detects and classifies stuttering from voice input while providing personalized remediation. It integrates **speech processing, machine learning, and blockchain** to ensure **secure, accurate, and accessible speech therapy solutions**.
